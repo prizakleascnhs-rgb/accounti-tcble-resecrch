@@ -1,0 +1,329 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounti-Table Research | Alternative Learning Method for Accounting</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+        :root {
+            --primary: #9d65c9;
+            --secondary: #7b48b8;
+            --light: #f3eaf9;
+            --dark: #2d2340;
+            --accent: #b888e0;
+        }
+        body {
+            background-color: #f9f5fc;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #b888e0, #9d65c9);
+            color: white;
+            padding: 2.5rem 2rem;
+            text-align: center;
+        }
+        .logo-container {
+            margin-bottom: 1.5rem;
+        }
+        .school-logo {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(123, 72, 184, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--primary);
+        }
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+        }
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.2rem;
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 0.5rem;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.95;
+            font-style: italic;
+        }
+        .explore-btn-container {
+            text-align: center;
+            margin-top: 1.8rem;
+        }
+        .explore-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 0.9rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(157, 101, 201, 0.3);
+        }
+        .explore-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(157, 101, 201, 0.4);
+            background: linear-gradient(135deg, var(--secondary), #653899);
+        }
+        .picture-section {
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(180deg, var(--light), transparent);
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        .center-picture {
+            max-width: 450px;
+            width: 50%;
+            border-radius: 12px;
+            box-shadow: 0 6px 25px rgba(123, 72, 184, 0.15);
+            border: 4px solid white;
+        }
+        .picture-caption {
+            margin-top: 1rem;
+            color: var(--secondary);
+            font-style: italic;
+            font-weight: 500;
+        }
+        .download-btn-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            background: linear-gradient(135deg, #653899, #4a2a73);
+            color: white;
+            padding: 1rem 2.2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(101, 56, 153, 0.35);
+        }
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(101, 56, 153, 0.45);
+        }
+        .def-term {
+            font-weight: 600;
+            color: var(--secondary);
+        }
+        .def-section {
+            margin-bottom: 1.5rem;
+        }
+        .def-section h4 {
+            color: var(--primary);
+            margin: 1rem 0 0.5rem;
+            font-size: 1.05rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .team-member {
+            background: var(--light);
+            padding: 1.2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+        .team-member h4 {
+            color: var(--secondary);
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+        footer {
+            background: linear-gradient(135deg, #7b48b8, #653899);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 1.6rem; }
+            .container { padding: 1rem; }
+            .card { padding: 1.2rem; }
+            .school-logo { width: 90px; height: 90px; }
+            .explore-btn { padding: 0.75rem 2rem; font-size: 1rem; }
+            .download-btn { padding: 0.85rem 1.8rem; font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <!-- ============================================== -->
+    <!-- logo.jpg
+    <!-- ============================================== -->
+    <div class="logo-container">
+        <img src="logo.jpg">
+    </div>
+
+    <h1> The Effectiveness of Accounti-Table</h1>
+    <p class="tagline">As an Alternative Method of Learning Accounting</p>
+    <p style="margin-top: 1rem; opacity: 0.9;">A Research Study for ABM Senior High School Students</p>
+</header>
+
+<div class="container">
+    <!-- About the Study -->
+    <div class="card">
+        <h2> About the Study</h2>
+        <p><strong>Accounti-Table</strong> is an interactive, structured learning tool designed to help students easily master account titles, concepts, and rules in accounting. This study evaluates its effectiveness as an alternative to traditional lecture-based teaching for Senior High School ABM students.</p>
+        <p style="margin-top: 1rem;">The research focuses on three key areas: <em>comprehension of accounting concepts</em>, <em>academic performance</em>, and <em>student engagement & motivation</em>.</p>
+        
+        <div class="explore-btn-container">
+            <a href="#explore-section" class="explore-btn">🔍 Explore More</a>
+        </div>
+    </div>
+
+    <!-- Explore Section -->
+    <div id="explore-section">
+        <!-- Center Picture Area -->
+        <div class="tble.jpg">
+            <h2 style="border: none; margin-bottom: 0.5rem;"> Accounti-Table in Action</h2>
+            <img 
+                src="tble.jpg" 
+                alt="Accounti-Table Learning Tool" 
+                class="center-picture"
+            >
+            <p class="picture-caption">The Accounti-Table — an innovative learning tool for ABM students</p>
+        </div>
+
+        <!-- Definition of Terms -->
+        <div class="card">
+            <h2> Definition of Terms</h2>
+            
+            <div class="def-section">
+                <h4> Conceptually Defined</h4>
+                <p><span class="def-term">Academic Performance:</span> The extent to which a student has achieved their short or long-term educational goals, commonly measured through grades or assessment scores (Cascio, 2019).</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Accounti-Table:</span> A new, interactive learning tool arranged in a reference table to facilitate the mastery of account titles and important accounting concepts.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Accounting:</span> A systematic method of recording, classifying, and summarizing financial transactions in a significant manner (American Institute of Certified Public Accountants, 2020).</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Alternative Learning Method:</span> An instructional approach that differs from traditional lecture-based teaching, often emphasizing interactivity and hands-on practice (Hills, 2020).</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Comprehension:</span> The ability to grasp, process, and understand the meaning of concepts and information (Duke, 2019).</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Engagement:</span> The degree of active participation, interest, and involvement of a student during learning (Reeve, 2018).</p>
+            </div>
+
+            <div class="def-section">
+                <h4> Operationally Defined</h4>
+                <p><span class="def-term">Academic Performance:</span> Refers to the scores of the students in accounting tests and quizzes before and after using Accounti-Table.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Accounti-Table:</span> The instructional material developed and used in this study to determine its effect on students' comprehension and engagement.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Accounting:</span> Refers to the core subject taken by Grade 11 and 12 ABM students covered in this research.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Alternative Learning Method:</span> Refers to the use of Accounti-Table in place of standard teaching aids.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Comprehension:</span> Refers to the students' ability to correctly identify and explain accounting concepts as measured by the assessment test.</p>
+                <p style="margin-top: 0.5rem;"><span class="def-term">Engagement:</span> Refers to the students' level of participation and interaction recorded through survey responses during the use of Accounti-Table.</p>
+            </div>
+
+            <!-- Download Button -->
+            <div class="download-btn-container">
+                <a href="RESEARCH-PAPER.docx" download class="download-btn">
+                    📄 Download Full Research Paper
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Research Team -->
+    <div class="card">
+        <h2> Research Team</h2>
+        <p style="margin-bottom: 1rem;">Meet the researchers behind this study:</p>
+        <div class="grid">
+            <div class="team-member">
+                <h4>Czarina</h4>
+                <p>Lead Researcher</p>
+            </div>
+            <div class="team-member">
+                <h4>Priza K.</h4>
+                <p>Researcher — Accounting</p>
+            </div>
+            <div class="team-member">
+                <h4>Buce M.</h4>
+                <p>Researcher — Comprehension</p>
+            </div>
+            <div class="team-member">
+                <h4>Manalo N.</h4>
+                <p>Researcher — Academic Performance</p>
+            </div>
+          
+        </div>
+    </div>
+
+    <!-- Research Overview -->
+    <div class="card">
+        <h2>🔍 Research Overview</h2>
+        <p><strong>🎯 Objective:</strong> Determine if Accounti-Table improves understanding, grades, and participation in accounting classes.</p>
+        <p style="margin-top: 0.5rem;"><strong>👥 Respondents:</strong> Grade 11 & 12 ABM Students — School in Candelaria, Quezon</p>
+        <p style="margin-top: 0.5rem;"><strong>📅 School Year:</strong> 2026 – 2027</p>
+        <p style="margin-top: 0.5rem;"><strong>📚 Key Variables:</strong> Comprehension • Academic Performance • Engagement</p>
+    </div>
+
+    <!-- Significance -->
+    <div class="card">
+        <h2>✨ Who Benefits?</h2>
+        <ul style="margin-left: 1.5rem; margin-top: 0.8rem;">
+            <li style="margin-bottom: 0.5rem;"><strong>Students:</strong> Easier, more interactive way to learn complex accounting concepts</li>
+            <li style="margin-bottom: 0.5rem;"><strong>Teachers:</strong> New instructional tool to diversify teaching strategies</li>
+            <li><strong>Future Researchers:</strong> Reference for developing innovative accounting learning aids</li>
+        </ul>
+    </div>
+
+    <!-- Theoretical Framework -->
+    <div class="card">
+        <h2>🧠 Theoretical Foundation</h2>
+        <p>Anchored on three learning theories:</p>
+        <ul style="margin-left: 1.5rem; margin-top: 0.8rem;">
+            <li style="margin-bottom: 0.5rem;">Bruner's <strong>Constructivist Learning Theory</strong> (1961)</li>
+            <li style="margin-bottom: 0.5rem;">Kolb's <strong>Experiential Learning Theory</strong> (1984)</li>
+            <li>Plass et al., <strong>Game-Based Learning Theory</strong> (2015)</li>
+        </ul>
+    </div>
+
+    <!-- Bottom Download -->
+    <div class="card" style="text-align: center;">
+        <h2>📥 Get the Full Research</h2>
+        <p style="margin-bottom: 1rem;">Download the complete research paper to read all chapters, references, and appendices.</p>
+        <a href="RESEARCH-PAPER.docx" download class="download-btn">
+            📄 Download Research Paper (.docx)
+        </a>
+    </div>
+</div>
+
+<footer>
+    <p><strong>Research Study: The Effectiveness of Accounti-Table as an Alternative Method of Learning Accounting</strong></p>
+    <p style="margin-top: 0.5rem; opacity: 0.8;">Conducted by ABM Students • School Year 2026–2027 • Candelaria, Quezon</p>
+</footer>
+
+</body>
+</html>
